@@ -1,0 +1,2 @@
+# stroke-prediction
+ https://colab.research.google.com/notebooks/data_table.ipynb
